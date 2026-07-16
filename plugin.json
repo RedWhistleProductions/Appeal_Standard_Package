@@ -1,0 +1,22 @@
+{
+    "schema_version":  1,
+    "name":  "Appeal_Standard_Package",
+    "version":  "1.0.0-beta.1",
+    "module":  "Package",
+    "platforms":  [
+                      "windows-x64",
+                      "linux-x64"
+                  ],
+    "artifacts":  {
+                      "windows":  "Appeal_Standard_Package.dll",
+                      "linux":  "Appeal_Standard_Package.so"
+                  },
+    "runtime_dependencies":  {
+                                 "windows":  [
+
+                                             ],
+                                 "linux_debian":  [
+
+                                                  ]
+                             }
+}
