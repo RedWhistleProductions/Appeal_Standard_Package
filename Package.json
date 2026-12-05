@@ -1,0 +1,7 @@
+{
+  "schema": "appeal.package.v1",
+  "id": "Appeal_Standard_Package",
+  "type": "Plugin",
+  "module": "Package",
+  "version": "1.0.0-beta.1"
+}

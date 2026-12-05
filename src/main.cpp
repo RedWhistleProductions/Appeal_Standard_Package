@@ -1,3 +1,6 @@
+#include <string>
+#include <cstdlib>
+static std::string Appeal_Default_Resources() { const char *p=std::getenv("APPEAL_RESOURCE_FOLDER");return p&&*p?p:"./Resources"; }
 #include <algorithm>
 #include <filesystem>
 #include <fstream>
@@ -6,15 +9,17 @@
 #include <sstream>
 #include <string>
 #include <vector>
+#include <cstdlib>
+
 
 namespace fs = std::filesystem;
 
 bool DEBUG = false;
-std::string Resources_Path = "./Resources";
-std::string Package_Path = "./Resources/Package";
-std::string Repo_File = "./Resources/Package/Repos.txt";
-std::string Installed_Path = "./Resources/Package/Installed";
-std::string Cache_Path = "./Resources/Package/Cache";
+std::string Resources_Path = (Appeal_Default_Resources()+"");
+std::string Package_Path = (Appeal_Default_Resources()+"/Package");
+std::string Repo_File = (Appeal_Default_Resources()+"/Package/Repos.txt");
+std::string Installed_Path = (Appeal_Default_Resources()+"/Package/Installed");
+std::string Cache_Path = (Appeal_Default_Resources()+"/Package/Cache");
 std::string Current_Format = "directory";
 int Compression_Level = 6;
 std::map<std::string, std::string> Repos;
